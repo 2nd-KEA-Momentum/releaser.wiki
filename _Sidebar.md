@@ -45,8 +45,8 @@
 <br>
 
 ## 멘토링
-### 🧑‍🏫 1회차 멘토링  
-### 🧑‍🏫 2회차 멘토링  
-### 🧑‍🏫 3회차 멘토링  
+### [🧑‍🏫 1회차 멘토링](https://github.com/2nd-KEA-Momentum/releaser/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B3%B4%EA%B3%A0%EC%84%9C#1%ED%9A%8C%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B3%B4%EA%B3%A0%EC%84%9C)  
+### [🧑‍🏫 2회차 멘토링](https://github.com/2nd-KEA-Momentum/releaser/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B3%B4%EA%B3%A0%EC%84%9C#2%ED%9A%8C%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B3%B4%EA%B3%A0%EC%84%9C)  
+### [🧑‍🏫 3회차 멘토링](https://github.com/2nd-KEA-Momentum/releaser/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%8F%AB-%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B3%B4%EA%B3%A0%EC%84%9C#3%ED%9A%8C%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EB%B3%B4%EA%B3%A0%EC%84%9C)  
 
 <br>
