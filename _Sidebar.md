@@ -1,6 +1,6 @@
 <!-- Releaser 배너 로고 이미지 클릭하면 HOME 페이지로 이동 -->
 <a href="https://github.com/2nd-KEA-Momentum/releaser/wiki">
-<img src="https://github.com/2nd-KEA-Momentum/releaser/assets/77925666/29612665-d618-4406-9e80-101c4ea9d568" width="60%" />
+<img src="https://github.com/2nd-KEA-Momentum/releaser/assets/77925666/29612665-d618-4406-9e80-101c4ea9d568" />
 </a>
 
 <br>
